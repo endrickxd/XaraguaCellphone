@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /checkout
+Disallow: /confirmacion
+Disallow: /admin
+
+Sitemap: https://xaraguacellphone.netlify.app/sitemap.xml

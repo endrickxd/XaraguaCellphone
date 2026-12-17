@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="es-DO">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>XaraguaCellphone — Celulares, gadgets y accesorios en República Dominicana</title>
+    <meta name="description" content="Compra celulares Apple, Samsung, Xiaomi, Motorola y Google, gadgets y accesorios con garantía, ofertas y envío a todo República Dominicana." />
+    <meta name="keywords" content="celulares RD, tienda de celulares, iPhone República Dominicana, Samsung Galaxy, Xiaomi, accesorios, gadgets, XaraguaCellphone" />
+    <meta name="theme-color" content="#fbfaf8" />
+    <script>
+      // Aplica el tema guardado (o el del sistema) antes de pintar, para evitar parpadeo.
+      try {
+        var t = localStorage.getItem("xc-theme");
+        if (!t) t = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        document.documentElement.dataset.theme = t;
+      } catch (e) { document.documentElement.dataset.theme = "light"; }
+    </script>
+    <meta name="robots" content="index, follow" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="XaraguaCellphone" />
+    <meta property="og:locale" content="es_DO" />
+    <meta property="og:title" content="XaraguaCellphone — Tu próximo celular, hoy" />
+    <meta property="og:description" content="Celulares, gadgets y accesorios con garantía y envío a todo el país." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Store",
+        "name": "XaraguaCellphone",
+        "description": "Tienda de celulares, gadgets y accesorios en República Dominicana",
+        "url": "https://xaraguacellphone.netlify.app",
+        "currenciesAccepted": "DOP",
+        "address": { "@type": "PostalAddress", "addressCountry": "DO" }
+      }
+    </script>
+  </head>
+  <body>
+    <noscript>XaraguaCellphone necesita JavaScript activado para funcionar.</noscript>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
