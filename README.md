@@ -1,35 +1,68 @@
+<div align="center">
+
 # XaraguaCellphone
 
-Tienda online de celulares, gadgets y accesorios para República Dominicana.
-React 19 + Vite + Netlify Functions (correo con la factura y cupones guardados en Netlify Blobs).
+**Tienda online de celulares, gadgets y accesorios para República Dominicana.**
 
-## Primeros pasos
-```powershell
-npm install
-Copy-Item .env.example .env   # y completa los datos
-npm run imagenes              # descarga las fotos reales a public/img/
-npx netlify dev               # tienda + funciones en http://localhost:8888
-```
-`npm run dev` también funciona, pero sin correo ni panel de cupones (usa los cupones de ejemplo).
+![React](https://img.shields.io/badge/React_19-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=reactrouter&logoColor=white)
+![Netlify](https://img.shields.io/badge/Netlify_Functions-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-## Fotos de los productos
-`npm run imagenes` busca cada modelo en GSMArena y guarda su foto en `public/img/<id>.jpg`.
-El sitio usa primero la foto local, luego la URL de `image` en `src/data/products.js` y, si ninguna carga, una ilustración.
-Para usar tu propia foto, guárdala como `public/img/<id>.jpg` (el `id` está en `src/data/products.js`).
+</div>
 
-## Cupones de descuento
-Entra a `/admin` con la contraseña de `ADMIN_PASSWORD`. Desde ahí puedes:
-- generar un código aleatorio o escribir el tuyo,
-- elegir porcentaje, monto fijo en RD$ o envío gratis,
-- poner compra mínima, límite de usos y fecha de vencimiento,
-- mostrarlo u ocultarlo en la página de ofertas, activarlo, desactivarlo, editarlo, compartirlo por WhatsApp o eliminarlo.
-El servidor valida el cupón y recalcula el total, y cuenta cada uso.
+---
 
-## Variables de entorno (también en Netlify → Site configuration → Environment variables)
-| Variable | Para qué |
+## Sobre el proyecto
+
+XaraguaCellphone es una tienda en línea de celulares, gadgets y accesorios. El cliente puede explorar el catálogo, armar su carrito, completar la compra y recibir la factura en su correo. Está pensada para el mercado dominicano: precios en RD$ con ITBIS desglosado, las 32 provincias, validación de teléfonos y cédula dominicana, y seguimiento de pedidos por WhatsApp.
+
+## Funcionalidades
+
+- **Catálogo por categorías:** celulares, gadgets y accesorios, con filtros por marca, gama, precio y ofertas, búsqueda y ordenamiento.
+- **Carrusel de destacados:** se mueve con el ratón, el teclado o deslizando en el móvil.
+- **Ficha de producto:** foto con zoom, especificaciones técnicas, valoraciones con estrellas y reseñas de clientes.
+- **Carrito persistente:** controla las cantidades, muestra cuánto falta para el envío gratis y avisa con notificaciones animadas.
+- **Compra con validaciones:** nombre, correo, teléfono (809/829/849), cédula con dígito verificador, provincia y método de pago.
+- **Factura electrónica:** se envía por correo con el ITBIS desglosado y también se puede imprimir o guardar como PDF.
+- **Cupones de descuento:** un panel de administración permite generar códigos de porcentaje, monto fijo o envío gratis, con compra mínima, límite de usos y fecha de vencimiento.
+- **Seguimiento por WhatsApp:** un botón flotante abre WhatsApp con el número de la factura ya escrito.
+- **Modo claro y oscuro,** con animaciones de rebote y diseño responsive.
+- **SEO:** metaetiquetas por página, Open Graph, datos estructurados (JSON-LD), y `sitemap.xml` y `robots.txt` que se generan solos.
+
+## Stack tecnológico
+
+| Capa | Tecnología |
 |---|---|
-| `VITE_SITE_URL` | URL pública (SEO y sitemap) |
-| `VITE_WHATSAPP` | Número de WhatsApp de la tienda, ej. 18095551234 |
-| `ADMIN_PASSWORD` | Contraseña del panel de cupones |
-| `SMTP_HOST`, `SMTP_PORT`, `SMTP_USER`, `SMTP_PASS` | Correo para enviar facturas (con Gmail usa una contraseña de aplicación) |
-| `STORE_EMAIL`, `STORE_NAME` | Copia de cada factura y nombre de la tienda |
+| Frontend | React 19, React Router 7 |
+| Build | Vite |
+| Estilos | CSS puro (variables, animaciones y diseño responsive) |
+| Backend | Netlify Functions (Node.js) |
+| Base de datos | Netlify Blobs (cupones) |
+| Correo | Nodemailer (SMTP) |
+| SEO | JSON-LD · Open Graph · Sitemap |
+| Despliegue | Netlify |
+
+## Capturas
+
+### Inicio
+![Inicio](public/screenshots/Inicio.png)
+
+### Celulares
+![Celulares](public/screenshots/Celulares.png)
+
+### Carrito
+![Carrito](public/screenshots/Carrito.png)
+
+### Factura
+![Factura](public/screenshots/Factura.png)
+
+---
+
+<div align="center">
+
+Desarrollado por **Xavier Matos** · [endricdev.netlify.app](https://endricdev.netlify.app)
+
+</div>
